@@ -5,12 +5,189 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Penguin Fashion</title>
+    <!-- Tailwind css and DaisyUI CDN  -->
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 </head>
 
 <body>
-    <header></header>
-    <main></main>
-    <footer></footer>
+    <!-- header section start -->
+    <header class="bg-[#FFFBF0]">
+        <!-- navber section  -->
+        <nav class="py-2 md:px-2 lg:px-32 shadow-sm">
+            <div class="navbar">
+                <div class="navbar-start">
+                    <!-- Mobile Menu Dropdown -->
+                    <div class="dropdown">
+                        <div tabindex="0" role="button" class="btn btn-ghost lg:hidden">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24"
+                                stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M4 6h16M4 12h8m-8 6h16" />
+                            </svg>
+                        </div>
+                        <ul tabindex="0"
+                            class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow font-medium">
+                            <li><a>Home</a></li>
+                            <li><a>Product</a></li>
+                            <li><a>About Us</a></li>
+                            <li><a>Contact Us</a></li>
+                        </ul>
+                    </div>
+                    <!-- Logo -->
+                    <a class="btn btn-ghost text-xl">
+                        <img class="w-72" src="icons/logo.png" alt="">
+                    </a>
+                </div>
+
+                <!-- Desktop Menu & Button -->
+                <div class="navbar-end gap-4 items-center">
+                    <ul class="menu menu-horizontal hidden lg:flex px-1 font-bold">
+                        <li><a>Home</a></li>
+                        <li><a>Product</a></li>
+                        <li><a>About Us</a></li>
+                        <li><a>Contact Us</a></li>
+                    </ul>
+                    <button class="btn btn-secondary bg-gradient-to-r from-[#A4BC46] to-[#85A019]">BUY
+                        NOW</button>
+                </div>
+            </div>
+        </nav>
+
+        <!-- banner section  -->
+        <div
+            class="flex flex-col-reverse md:flex-row items-center justify-between my-8 px-4 md:px-4 lg:px-32 pt-4 pb-20 gap-8">
+            <div class="text-center md:text-left">
+                <h1 class="text-4xl sm:text-5xl lg:text-7xl uppercase font-bold">
+                    <span class="text-[#FABE4C]">Be the Penguins</span><br>
+                    <span class="text-[#363958]">of Winter</span>
+                </h1>
+                <p class="mt-4 text-gray-500 text-sm sm:text-base">
+                    Thriving together through the bitter frost and icy winds, finding warmth in each other amidst the
+                    quiet magic of the season.
+                </p>
+                <button class="btn btn-secondary bg-gradient-to-r from-[#A4BC46] to-[#85A019] mt-6">BUY NOW</button>
+            </div>
+            <div class="w-full md:w-auto flex justify-center">
+                <img class="w-3/4 sm:w-2/3 md:w-full max-w-md object-contain" src="images/model.png"
+                    alt="Penguin Fashion Model">
+            </div>
+        </div>
+    </header>
+    <!-- header section end -->
+    <!-- main section start  -->
+    <main>
+        <!-- woman jacket section  -->
+        <section class="my-8 px-4 md:px-4 lg:px-32 pt-4 pb-20">
+            <h2 class="text-4xl font-bold mb-8 text-[#363958]">Woman Jacket Collections</h2>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 justify-items-center">
+
+                <!-- Card 1 -->
+                <div class="card bg-white shadow-xl p-4 w-72 rounded-2xl flex flex-col items-center">
+                    <figure class="bg-gray-100 rounded-xl p-6 w-full flex justify-center">
+                        <img src="images/jacket-1.png" alt="Yellow Coat Jacket" class="object-contain h-60" />
+                    </figure>
+                    <div class="card-body p-4 w-full">
+                        <h2 class="card-title text-[#363958] font-bold text-xl">Yellow Coat Jacket</h2>
+                        <p class="text-gray-500 text-sm mt-1">Brighten up the gloomiest days with a vibrant pop of
+                            sunshine.</p>
+                        <div class="flex justify-between items-center mt-4 w-full">
+                            <span class="text-2xl font-bold text-[#FABE4C]">$234</span>
+                            <button
+                                class="btn border-none bg-[#9ACD32] hover:bg-[#86b52b] text-white flex items-center gap-2">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24"
+                                    stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z" />
+                                </svg>
+                                BUY NOW
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="card bg-white shadow-xl p-4 w-72 rounded-2xl flex flex-col items-center">
+                    <figure class="bg-gray-100 rounded-xl p-6 w-full flex justify-center">
+                        <img src="images/jacket-2.png" alt="Ladies Jacket" class="object-contain h-60" />
+                    </figure>
+                    <div class="card-body p-4 w-full">
+                        <h2 class="card-title text-[#363958] font-bold text-xl">Ladies Jacket</h2>
+                        <p class="text-gray-500 text-sm mt-1">Stay cozy and fashionable while braving the chilly winds.
+                        </p>
+                        <div class="flex justify-between items-center mt-4 w-full">
+                            <span class="text-2xl font-bold text-[#FABE4C]">$250</span>
+                            <button
+                                class="btn border-none bg-[#9ACD32] hover:bg-[#86b52b] text-white flex items-center gap-2">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24"
+                                    stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z" />
+                                </svg>
+                                BUY NOW
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="card bg-white shadow-xl p-4 w-72 rounded-2xl flex flex-col items-center">
+                    <figure class="bg-gray-100 rounded-xl p-6 w-full flex justify-center">
+                        <img src="images/jacket-3.png" alt="Woman Leather Jacket" class="object-contain h-60" />
+                    </figure>
+                    <div class="card-body p-4 w-full">
+                        <h2 class="card-title text-[#363958] font-bold text-xl">Leather Jacket</h2>
+                        <p class="text-gray-500 text-sm mt-1">A classic choice combining durability with sleek, modern
+                            style.</p>
+                        <div class="flex justify-between items-center mt-4 w-full">
+                            <span class="text-2xl font-bold text-[#FABE4C]">$299</span>
+                            <button
+                                class="btn border-none bg-[#9ACD32] hover:bg-[#86b52b] text-white flex items-center gap-2">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24"
+                                    stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z" />
+                                </svg>
+                                BUY NOW
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="card bg-white shadow-xl p-4 w-72 rounded-2xl flex flex-col items-center">
+                    <figure class="bg-gray-100 rounded-xl p-6 w-full flex justify-center">
+                        <img src="images/jacket-1.png" alt="Casual Winter Jacket" class="object-contain h-60" />
+                    </figure>
+                    <div class="card-body p-4 w-full">
+                        <h2 class="card-title text-[#363958] font-bold text-xl">Casual Jacket</h2>
+                        <p class="text-gray-500 text-sm mt-1">Lightweight yet exceptionally warm for your daily routine.
+                        </p>
+                        <div class="flex justify-between items-center mt-4 w-full">
+                            <span class="text-2xl font-bold text-[#FABE4C]">$210</span>
+                            <button
+                                class="btn border-none bg-[#9ACD32] hover:bg-[#86b52b] text-white flex items-center gap-2">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24"
+                                    stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z" />
+                                </svg>
+                                BUY NOW
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+    <!-- main section start  -->
+
+    <footer>
+
+    </footer>
 </body>
 
 </html>
